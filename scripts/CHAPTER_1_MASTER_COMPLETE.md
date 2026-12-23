@@ -126,11 +126,13 @@ Durai looks at him.
 Evlo?
 
 **BOY**
-Thirty.
+Muppadhu velli, anna.
 
-Durai takes thirty ringgit from his pocket.
+Durai nods once.
 
-Hands it to him.
+Wraps a small bundle of flowers.
+
+Hands the FLOWERS to the boy. No money changes hands — the credit is given in silence.
 
 **DURAI**
 Poi kuduthudu.
@@ -2001,7 +2003,7 @@ Durai stands.
 
 **DURAI**
 
-Flowers-a adichirukkaanga.
+Poo-ve adichirukkaanga.
 
 Beat.
 
@@ -2083,7 +2085,7 @@ Avan enna sonnaan?
 
 **MAN**
 
-“Flowers-a adichirukkaanga. Manushan-a illa.”
+“Poo-ve adichirukkaanga. Manushan-a illa.”
 
 Maaran laughs quietly.
 
