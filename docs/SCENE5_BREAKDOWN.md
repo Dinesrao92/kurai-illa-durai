@@ -84,6 +84,34 @@
 8. s5_H2_shop_night — closed shop, dim warm light, wet driver + Durai seated + Kavin
 (s5_H_maaran_office ✅ already in vault)
 
+---
+
+## 🎥 PROMPT DOCTRINE v2 (locked after S4_04b_v3 test)
+**FACE-TO-FACE LOCK (every dialogue clip):** characters squared toward each other, direct eye contact while speaking AND listening, never looking away, never at camera. No "glancing" stage directions ever.
+
+**LANGUAGE BLOCK (every dialogue clip):** per-line acting directions (tone/speed/emotion) + "natural colloquial Malaysian Tamil, relaxed street cadence, authentic native pronunciation, low conversational volume, serious grounded delivery like a realistic crime film — never theatrical, never sing-song, never comedic, no exaggerated intonation, no formal literary Tamil, no foreign accent."
+
+**CAMERA STYLE — per beat (not one-size-fits-all):**
+- 🎥 COVERAGE = shot-reverse-shot, OTS ↔ reaction close-ups, slow push-ins → public tension beats
+- 🎬 STILLNESS = single setup, slow push-in only → intimate/emotional beats (stillness = power)
+- ⚡ DYNAMIC = handheld, low/high angles, whips, crash-zoom → action beats
+- 🐍 CREEP = one slow menacing push-in → Maaran solo beats
+
+**SCENE 5 CAMERA ASSIGNMENTS:**
+| Clip | Style |
+|---|---|
+| S5_01 market B-roll | ⚡ DYNAMIC (gliding track through stalls) |
+| S5_02 collector demands | 🎥 COVERAGE |
+| S5_03 Kavin watching | 🎬 STILLNESS (slow push on his face) |
+| S5_04a/b shop report | 🎬 STILLNESS (quiet two-shot) |
+| S5_05a/b/c public confrontation | 🎥 COVERAGE (the big beat) |
+| S5_06 young vendor | 🎬 STILLNESS |
+| S5_07a MPV cuts lorry | ⚡ DYNAMIC (low angle, headlight whip) |
+| S5_07b/d driver + men | 🎥 COVERAGE w/ handheld tension |
+| S5_07c flowers in mud | ⚡ DYNAMIC (crash-zoom garland drop) |
+| S5_08a/b/c Durai's code | 🎬 STILLNESS (emotional core — DO NOT cut fast) |
+| S5_09a/b Maaran office | 🐍 CREEP |
+
 ## ⚠️ OPEN DECISIONS (need your call, macha)
 1. **Kavin Scene 5 tee color** — I propose DARK GREEN (new day; blue = Sc4). Lock?
 2. S5_07a/c action beats → Studio Wan (per probation rule) — OR your Kling app 2.5 Turbo 720p?
