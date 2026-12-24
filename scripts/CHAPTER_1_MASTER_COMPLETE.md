@@ -1283,9 +1283,57 @@ Ivan yaaru?
 Rahim answers without thinking.
 
 **RAHIM**
-Durai anna oda paiyan maadhiri.
+Durai anna oda thambi.
 
 The men look at each other.
+
+---
+
+### EXT. RAHIM'S MAMAK SHOP — MOMENTS LATER
+
+The men ride off.
+
+Kavin walks back. He saw more than he let on.
+
+**KAVIN**
+Anna... antha rendu peru yaaru?
+
+Rahim looks around. Lowers his voice.
+
+**RAHIM**
+Maaran oda aatkal.
+
+**KAVIN**
+Maaran-aa? Peru mattum dhaan kettirukken. Yaaru avan?
+
+**RAHIM**
+Nee paakkaama irukkardhe nalladhu dei.
+
+Kavin waits. Rahim can't help himself.
+
+**RAHIM**
+JB-la periya aal. Lorry, godown, port... ellame avan kai-la.
+
+**RAHIM**
+Avan peru sonnale JB-la kadai saathiduvaanga.
+
+Beat.
+
+**RAHIM**
+Ippo avan kannu... Brickfields mela.
+
+Kavin is quiet for a moment.
+
+**KAVIN**
+Durai anna-ku theriyuma?
+
+Rahim looks at the envelope in his hand.
+
+**RAHIM**
+...Adhaan dei bayam.
+
+> **[CANON NOTE]** Kavin knows only Maaran's NAME — never seen his face, knows nothing about him. Rahim's story is Kavin's (and the audience's) first portrait of Maaran: the notorious big shot of JB.
+
 
 ---
 
