@@ -1,5 +1,7 @@
 # 🎬 SCENE 5 — THE BOUNDARY · PRODUCTION BREAKDOWN
 
+> ✅ **SCENE WRAPPED 2026-12-28 — 14/14 beats shot, QC-passed, in vault.** 07a/07c done via omni-flash (Studio Wan homework no longer needed). 07a v2 = no-contact canon fix.
+
 **Story:** Maaran's men start weekly "protection" at the flower market → Durai publicly refuses ("Avan vandhu sollattum — nee vara thevai illa") → NIGHT: flower lorry ambushed, load destroyed = FIRST WARNING → Durai's code: flowers were hit, not people, so no hands raised — but market pays NOTHING from now → Maaran: "Nalla dialogue. Aana dialogue-la business nadakkaadhu."
 
 **14 clips · 6 sections · est. 2.5–3.0 min screen time**
